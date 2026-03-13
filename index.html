@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome</title>
+    <style>
+        body { font-family: sans-serif; background-color: #f0f2f5; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .card { background-color: #1a1b35; color: white; padding: 40px; border-radius: 12px; width: 350px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
+        h1 { color: #9c88ff; margin-bottom: 10px; }
+        p { color: #a0a0b5; font-size: 14px; margin-bottom: 20px; }
+        input { width: 90%; padding: 12px; border: 1px solid #333456; border-radius: 6px; background-color: #242545; color: white; margin-bottom: 20px; }
+        button { width: 100%; padding: 12px; background-color: #6c5ce7; color: white; border: none; border-radius: 6px; cursor: pointer; font-size: 16px; font-weight: bold; }
+        button:hover { background-color: #5b4bc4; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Welcome</h1>
+        <p>Please enter your name to receive a greeting.</p>
+        <form action="/submit-name" method="POST">
+            <input type="text" name="username" placeholder="Enter your name" required>
+            <button type="submit">Get Greeting</button>
+        </form>
+    </div>
+</body>
+</html>

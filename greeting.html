@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greeting</title>
+    <style>
+        body { font-family: sans-serif; background-color: #f0f2f5; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .card { background-color: #1a1b35; color: white; padding: 50px; border-radius: 12px; width: 350px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
+        h1 { color: #9c88ff; margin-bottom: 30px; }
+        a { color: #a0a0b5; text-decoration: none; font-size: 14px; transition: color 0.3s;}
+        a:hover { color: white; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Hello, {{USERNAME}}!</h1>
+        <a href="/">Go Back</a>
+    </div>
+</body>
+</html>
